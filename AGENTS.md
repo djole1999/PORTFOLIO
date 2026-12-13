@@ -32,5 +32,5 @@ use the editor.
 ## Portfolio architecture
 - Each portfolio section is its own route (/, /projekti, /usluge, /o-meni, /kontakt) sharing SiteShell from __root, because the brief requires a short home page and separate pages.
 - Shared project/service/contact data lives in src/lib/site-data*.ts so pages never duplicate content.
-- Keep contact validation and the Web3Forms payload builder in a browser-safe shared module; the form posts directly from the browser to Web3Forms (public access key, no own backend) and shows success only after Web3Forms confirms.
+- The contact route displays direct email and phone links only; do not render an inquiry form, because the owner removed it.
 - Use actual website captures through CDN asset pointers for project previews, not invented representations of the linked work.
