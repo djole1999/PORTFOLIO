@@ -4,7 +4,7 @@ export { CONTACT_EMAIL, CONTACT_PHONE, CONTACT_PHONE_HREF } from "./site-data-co
 export type Project = { title: string; description: string; tags: string[]; badge?: string; image?: string; url?: string };
 
 export const projects: Project[] = [
-  { title: "Atelier", description: "Luksuzni arhitektonski template", tags: ["React", "Tailwind CSS", "Vercel"], badge: "Demo projekat", image: "/atelier-preview.png", url: "https://template-mocha-one.vercel.app/" },
+  { title: "Butik Cveća Biljana", description: "Demo sajt cvećare", tags: ["React", "Tailwind CSS", "Vercel"], badge: "Demo projekat", image: "/butik-cveca-biljana-preview.png", url: "https://butik-cve-a-biljana-81q7.vercel.app/" },
   { title: "Gold Vet", description: "Demo sajt veterinarske ambulante", tags: ["React", "Responsive dizajn", "Vercel"], badge: "Demo projekat", image: "/gold-vet-preview.png", url: "https://responsive-magic-nu.vercel.app/" },
   { title: "Tattoo Studio Lupus", description: "Sajt za lokalni tattoo studio", tags: ["React", "Tailwind CSS", "Vercel"], badge: "U izradi", image: "/lupus-preview.png", url: "https://lupus-seven.vercel.app/" },
 ];
